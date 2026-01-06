@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create User</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-900 text-white min-h-screen">
+  <div class="max-w-7xl mx-auto px-4 py-8">
+    <!-- Title -->
+    <h1 class="text-5xl font-bold text-center mb-12">📝 My Blog Website</h1>
+
+    <!-- Nav -->
+    <div class="mb-8 text-right">
+      <a class="text-blue-400 hover:underline" href="/read">View All Blogs →</a>
+    </div>
+
+    <!-- Create User Form -->
+    <h2 class="text-2xl font-semibold mb-6">Create New Blog Post</h2>
+    <form action="/create" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <input class="p-3 bg-zinc-800 rounded" type="text" name="name" placeholder="Name" required />
+      <input class="p-3 bg-zinc-800 rounded" type="email" name="email" placeholder="Email" required />
+      <input class="p-3 bg-zinc-800 rounded md:col-span-2" type="text" name="image" placeholder="Image URL" required />
+      <textarea class="p-3 bg-zinc-800 rounded md:col-span-2 h-40 resize-none" name="content" placeholder="Write blog content..." required></textarea>
+      <div class="md:col-span-2 text-right">
+        <button class="bg-blue-500 hover:bg-blue-600 px-6 py-2 rounded text-white font-semibold" type="submit">Create Post</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

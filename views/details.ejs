@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><%= user.name %>'s Blog</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <div class="w-full h-full bg-zinc-900 p-10 text-white">
+    <a href="/read" class="text-blue-500 inline-block mb-5">← Back to All Blogs</a>
+
+    <div class="max-w-3xl mx-auto bg-zinc-800 p-6 rounded-lg">
+      <!-- ✅ Fixed image styling -->
+      <img src="<%= user.image %>" class="rounded-md mb-4 w-full h-64 object-contain bg-zinc-700" alt="<%= user.name %>" />
+      
+      <h1 class="text-3xl font-bold mb-2"><%= user.name %></h1>
+      <p class="text-gray-400 mb-4"><%= user.email %></p>
+      <p class="text-white text-lg whitespace-pre-line"><%= user.content %></p>
+    </div>
+  </div>
+</body>
+</html>
